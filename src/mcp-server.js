@@ -280,7 +280,6 @@ function hasDangerousPattern(commandText) {
 }
 
 function isDestructiveInFullMode(name, cleanArgs) {
-  if (name === "write_file") return true;
   if (name === "run_command") {
     const cmd = typeof cleanArgs.command === "string" ? cleanArgs.command : "";
     return DESTRUCTIVE_COMMAND_PATTERNS.some((p) => p.test(cmd));

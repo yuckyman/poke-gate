@@ -46,6 +46,7 @@ export async function startTunnel({ mcpUrl, token, onEvent }) {
     name: "poke-gate",
     token,
     cleanupOnStop: true,
+    syncIntervalMs: 0,
   });
 
   tunnel.on("connected", (info) => {
